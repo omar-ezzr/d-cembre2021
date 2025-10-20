@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styleof.css">
+</head>
+<body>
+    <form>
+
+    <fieldset class="container1">
+            
+                <legend>Information sur le profile</legend>
+                <label for="gender">Gender:</label>
+                <input type="radio" checked name="gender" value='homme' id="genderInp">Homme</select>
+                <input type="radio" name="gender" value='femme' id="genderInp">Femme</select>
+            
+            <p>oui je suis une societe</p>
+            <label for="nom_de_societe">Nom de societe:</label>
+            <input type="text" placeholder="Nom de societe" name="nom_de_societe">
+            <label for="nom_de_profile">Nom de profile:</label>
+            <input type="text" placeholder="Ex: Developeur senior en PHP" name="nom_de_profile">
+
+            <label for="searchForCities">Pays/Villes:</label>
+            <input type="text" list='cities' placeholder="Search here for cities..." class='search-bar' name='searchForCities'>
+                <datalist id='cities' >
+                    <option value="Rabat"></option>
+                    <option value="Casa"></option>
+                    <option value="Kentira"></option>
+                    <option value="Tanger"></option>
+                    <option value="Zagoura"></option>
+                    <option value="Sale"></option>
+                    <option value="Fes"></option>
+                    <option value="Meknass"></option>
+                    <option value="Chefchaouen"></option>
+                    <option value="Marrakech"></option>
+                    <option value="Souk larbea"></option>
+
+                </datalist>
+
+                <label for="telephone">Telephone:</label>
+                <input type="number" name="telephone" id="telephone" placeholder="00212764463497">
+
+        </fieldset>
+
+        <fieldset class="container2">
+            <legend>Disponibilite et competances</legend>
+            <label for="disponibilite">Disponibilite:</label>
+            <select name="disponibilite" id="disponibilite">
+                <option value="tout_le_temps">Tout le temps</option>
+                <option value="mi_temps">Mi temps</option>
+                <option value="que_les_weekends">Que les weekends</option>
+            </select>
+            <label for="tarif">Tarif</label>
+            <input type="number" placeholder="Ex: 400">
+
+
+            <label for="choix_de_comp"></label><p>Choisir les competences ainsi que le niveau de maitrise</p></label>
+            <div class="competence_cont">
+                <select name="choix_de_comp" placeholder='choisir'>
+
+                </select>
+            </div>
+            <button type="submit">Valider</button>
+        </fieldset>
+
+    </from>
+
+
+
+</body>
+</html>
